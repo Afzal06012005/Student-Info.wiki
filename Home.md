@@ -18,9 +18,9 @@
 
 ![IMG_20230925_153004 (1)](https://github.com/Afzal06012005/Student-Info/assets/145901527/a43e113b-4ee7-4892-af7f-53238eea43bb)
 
-Its me in my hoodie, as I stated before my name is Afzal, Afzal means roughly I can write 'The Prime'.
+Its me in my hoodie, as I stated before my name is Afzal, Afzal means 'The Prime'.
 And I belive that I am Prime, I am Afzal.
 
 ![IMG_20230925_151827](https://github.com/Afzal06012005/Student-Info/assets/145901527/e4d6d2d9-dc76-4414-a604-361281256f8e)
 
-I was bored and for fun I had taken this photo, and I was glad to see that it was awesome.
+I was bored and for fun I had taken this pic, and I was glad to see that it was awesome.
