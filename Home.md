@@ -23,4 +23,4 @@ And I belive that I am Prime, I am Afzal.
 
 ![IMG_20230925_151827](https://github.com/Afzal06012005/Student-Info/assets/145901527/c2f315a1-b5f7-4c4f-9b8e-869209ea6728)
 
-Having some fun.
+Having some fun with my headphones, which are gifted by a person who is very close to my heart.
