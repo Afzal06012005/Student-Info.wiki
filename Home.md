@@ -21,6 +21,6 @@
 Its me in my hoodie, as I stated before my name is Afzal, Afzal means 'The Prime'.
 And I belive that I am Prime, I am Afzal.
 
-![IMG_20230925_151827](https://github.com/Afzal06012005/Student-Info/assets/145901527/e4d6d2d9-dc76-4414-a604-361281256f8e)
+![IMG_20230925_151827](https://github.com/Afzal06012005/Student-Info/assets/145901527/c2f315a1-b5f7-4c4f-9b8e-869209ea6728)
 
-I was bored and for fun I had taken this pic, and I was glad to see that it was awesome.
+Having some fun.
