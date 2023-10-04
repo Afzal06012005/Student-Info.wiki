@@ -6,7 +6,6 @@
 * Class  : BE[First Year]
 * Div    : B
 * Roll No : 238
-* DOB    : 06-01-2005
 * Address: Mudhol
           Tq; Mudhol
           Dist; Bagalkot
